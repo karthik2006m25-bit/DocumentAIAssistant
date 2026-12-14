@@ -11,3 +11,5 @@ langchain-community
 faiss-cpu
 python-dotenv
 supabase
+tavily-python
+fpdf2

@@ -2,7 +2,6 @@ import pymupdf
 from docx import Document
 from pptx import Presentation
 from io import BytesIO
-from pathlib import Path
 
 
 # ==========================================
