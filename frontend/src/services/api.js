@@ -1,7 +1,8 @@
 import axios from "axios";
 
 export const api = axios.create({
-  baseURL: "/",
+  // Set VITE_API_URL (e.g. https://your-api.onrender.com) when the API is hosted separately.
+  baseURL: import.meta.env.VITE_API_URL || "/",
   timeout: 120000,
 });
 
